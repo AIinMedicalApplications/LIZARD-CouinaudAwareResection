@@ -1,0 +1,7 @@
+.idea
+results/
+train_log/
+test/
+imgs/
+utils/cpp_wrappers/cpp_subsampling/grid_subsampling.cpython-35m-x86_64-linux-gnu.so
+utils/cpp_wrappers/cpp_subsampling/build
